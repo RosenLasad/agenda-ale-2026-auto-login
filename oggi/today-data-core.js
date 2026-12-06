@@ -3,6 +3,7 @@
 
   window.AGENDA_TODAY_DATA = {
     byDay: {},
+    byDate: {},
 
     feastFallback: {
       title: "Oggi non ho ancora una ricorrenza compilata.",

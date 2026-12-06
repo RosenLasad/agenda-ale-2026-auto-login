@@ -177,7 +177,11 @@
   function getEditorial(date){
     var data = window.AGENDA_TODAY_DATA || {};
     var key = formatMMDD(date);
-    var dayData = (data.byDay && data.byDay[key]) || {};
+    var base = (data.byDay && data.byDay[key]) || {};
+    var dateKey = date.getFullYear() + "-" + key;
+    var override = (data.byDate && data.byDate[dateKey]) || {};
+    var dayData = Object.assign({}, base, override);
+    if (override.feast) dayData.feast = Object.assign({}, base.feast || {}, override.feast);
     var season = findRange(key, data.seasonRanges);
     var food = findRange(key, data.foodRanges);
     var proverb = dayData.proverb || pickByDay(date, data.proverbFallbacks);
