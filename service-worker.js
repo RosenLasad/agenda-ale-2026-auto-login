@@ -1,4 +1,4 @@
-const CACHE_NAME = "agenda-shell-v37";
+const CACHE_NAME = "agenda-shell-v38";
 
 const APP_SHELL = [
   "./",
@@ -11,6 +11,7 @@ const APP_SHELL = [
   "./oggi/today-data-core.js",
   "./oggi/today-data-2027-01.js",
   "./oggi/today-data-2027-02.js",
+  "./oggi/today-data-2027-03.js",
   "./oggi/today-data-2026-04.js",
   "./oggi/today-data-2026-05.js",
   "./oggi/today-data-2026-06.js",
