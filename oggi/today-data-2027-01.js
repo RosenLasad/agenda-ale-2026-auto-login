@@ -17,12 +17,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "Arvi cioi cioi.",
-      "translation": "Aprile, piovere piovere.",
-      "note": "Detto breve e popolare: aprile e luminoso, ma capriccioso."
+      "original": "Anno nêuvo, vitta nêuvâ.",
+      "translation": "Anno nuovo, vita nuova.",
+      "note": "Il primo giorno dell’anno invita a rinnovare abitudini e propositi."
     },
     "foodNote": "Un piatto di lenticchie in umido accompagna il pranzo di Capodanno; il giorno dopo sono ottime in una zuppa.",
-    "heroSubline": "Genova · domenica di Pasqua",
+    "heroSubline": "Genova · Capodanno",
     "practicalTip": "Le giornate hanno ripreso ad allungarsi dopo il solstizio, anche se il mattino resta ancora buio."
   },
   "01-02": {
@@ -40,12 +40,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "Arvî o dâ a fior de vitta.",
-      "translation": "Aprile dà il fiore della vita.",
-      "note": "Molto adatto a meta mese: luce, ripresa, vitalita."
+      "original": "Zenâ secco, sciùto e san bonn-a annâ a-o Villan.",
+      "translation": "Gennaio secco, asciutto e sano, buona annata al contadino.",
+      "note": "La tradizione contadina associava un gennaio asciutto a un buon raccolto."
     },
     "foodNote": "Le arance sono ottime in insalata con finocchi e olive taggiasche.",
-    "heroSubline": "Læte e vin fan sunnâ u campanin",
+    "heroSubline": "Zenâ secco, sciùto e san bonn-a annâ a-o Villan.",
     "practicalTip": "Con vento da nord, la costa può essere limpida ma molto esposta alle raffiche."
   },
   "01-03": {
@@ -63,12 +63,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "Se o cucco o no canta a-i vinti d’Arvî, o l’è mòrto o o l’è in cammin.",
-      "translation": "Se il cuculo non canta al 20 aprile, o è morto o sta arrivando.",
-      "note": "Sta benissimo subito dopo quello del 20, come continuazione naturale."
+      "original": "Zenò u impe u pussu, settembre u impe i timi.",
+      "translation": "Gennaio riempie i pozzi, settembre riempie i tini.",
+      "note": "Detto ligure sulle riserve d’acqua invernali e la vendemmia."
     },
     "foodNote": "Una minestra di cavolo nero e fagioli è un modo semplice per valorizzare le verdure invernali.",
-    "heroSubline": "Chi texe l'aragna o ne mangia a mosca",
+    "heroSubline": "Zenò u impe u pussu, settembre u impe i timi.",
     "practicalTip": "Nelle giornate limpide il sole basso valorizza i rilievi e le facciate della città."
   },
   "01-04": {
@@ -86,12 +86,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "Arvî amaro o fa o gran caro.",
-      "translation": "Un aprile freddo rende il grano prezioso.",
-      "note": "Bel proverbio da fine mese, piu severo e contadino."
+      "original": "Chi de stæ no se procûa, d’inverno o batte a coa.",
+      "translation": "Chi d’estate non si dà da fare, d’inverno batte la coda.",
+      "note": "La stagione fredda mette alla prova chi non ha preparato le provviste."
     },
     "foodNote": "I porri, stufati lentamente, possono diventare la base di una vellutata con patate.",
-    "heroSubline": "Chi l’ha o mâ l’ha o mâ, chi l’ha i dinæ o se ne va ",
+    "heroSubline": "Chi de stæ no se procûa, d’inverno o batte a coa.",
     "practicalTip": "Nei caruggi la luce diretta arriva per poco tempo: meglio scegliere le ore centrali per una passeggiata."
   },
   "01-05": {
@@ -109,12 +109,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "In mazzo l'ase o se gratta o cû",
-      "translation": "In maggio l'asino si gratta il sedere (segno di eccitazione per la primavera inoltrata).",
-      "note": "Detto scherzoso e popolare sulla primavera piena."
+      "original": "Pasquëta, gianca lasagnetta.",
+      "translation": "Epifania, lasagnetta bianca.",
+      "note": "Richiama la tradizione gastronomica ligure dell’Epifania."
     },
     "foodNote": "Per la calza della Befana si possono preparare biscotti semplici alle mandorle.",
-    "heroSubline": "O gattiño de San Benigno o l’aveiva l’anima in scio mento.",
+    "heroSubline": "Pasquëta, gianca lasagnetta.",
     "practicalTip": "Prima di una gita sui monti liguri controlla vento, temperatura e condizioni dei sentieri."
   },
   "01-06": {
@@ -132,12 +132,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "A-o vinti de mazzo o freido o l'è into laccio",
-      "translation": "Al venti di maggio il freddo è ormai \"al laccio\" (imprigionato/finito).",
-      "note": "Segna il punto in cui il freddo dovrebbe davvero mollare."
+      "original": "A Pasquëta ö giorno ö cresce un’ôetta.",
+      "translation": "All’Epifania il giorno cresce un’oretta.",
+      "note": "Il detto celebra il ritorno della luce dopo il solstizio; la misura è popolare, non astronomica."
     },
     "foodNote": "Il pandolce avanzato dalle feste è ancora un buon accompagnamento per il tè del pomeriggio.",
-    "heroSubline": "Pan d'un giorno e vin d'un anno.",
+    "heroSubline": "Genova · Epifania",
     "practicalTip": "Per eventuali spostamenti nel giorno dell’Epifania controlla gli orari festivi dei mezzi pubblici."
   },
   "01-07": {
@@ -155,12 +155,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "Chi n'ha de mazzo, n'ha de tutto l'anno",
-      "translation": "Chi non raccoglie (erbe/fieno) a maggio, ne risente tutto l'anno.",
-      "note": "Detto da lavori agricoli: maggio decide molto del resto dell'anno."
+      "original": "Chi campa tütu l’annu, u ve’ tüte e feste.",
+      "translation": "Chi vive tutto l’anno vede tutte le feste.",
+      "note": "Un invito a vivere con pazienza il nuovo anno."
     },
     "foodNote": "La farinata di ceci, calda e appena sfornata, è una merenda adatta alle giornate fredde.",
-    "heroSubline": "I figgeu son de chi i fa, non de chi i màngia.",
+    "heroSubline": "Chi campa tütu l’annu, u ve’ tüte e feste.",
     "practicalTip": "Dopo le feste, una breve passeggiata nelle ore di luce aiuta a riprendere le abitudini quotidiane."
   },
   "01-08": {
@@ -178,12 +178,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "Chi canta a mazzo, canta a gran voxe",
-      "translation": "Chi gioisce a maggio lo fa a gran voce.",
-      "note": "Proverbio finale da mese felice e aperto."
+      "original": "Duï soï, neive e freido.",
+      "translation": "Due soli, neve e freddo.",
+      "note": "Detto meteorologico popolare legato ai fenomeni ottici invernali."
     },
     "foodNote": "I broccoli si sposano con acciughe e pangrattato per condire la pasta.",
-    "heroSubline": "A l’é megio cadde da un scalin che da una schera.",
+    "heroSubline": "Duï soï, neive e freido.",
     "practicalTip": "Con l’umidità marina il freddo può risultare più pungente: vestirsi a strati è utile."
   },
   "01-09": {
@@ -201,12 +201,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "Se o ciêuve de Zùgno, a ricolta a s’ammuffisce",
-      "translation": "Se piove a giugno, il raccolto ammuffisce.",
-      "note": "Un altro proverbio contadino: giugno piovoso può far perdere ciò che sta maturando."
+      "original": "O bon mainâ o se conosce a-o cattivo tempo.",
+      "translation": "Il buon marinaio si riconosce col cattivo tempo.",
+      "note": "Le difficoltà rivelano l’esperienza, anche nelle burrasche invernali."
     },
     "foodNote": "Le patate e i carciofi possono essere cotti insieme in tegame con aglio e prezzemolo.",
-    "heroSubline": "Chi t'ha fæto i denti o t'ha da dâ o pan.",
+    "heroSubline": "O bon mainâ o se conosce a-o cattivo tempo.",
     "practicalTip": "Quando il cielo è sereno, cerca un punto panoramico per osservare il tramonto sul mare."
   },
   "01-10": {
@@ -224,12 +224,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "Chi n'ha fên de Zùgno, n'ha pe tutto l'anno",
-      "translation": "Chi non fa fieno a giugno, resta senza per tutto l'anno.",
-      "note": "Ricorda che il lavoro di giugno pesa su tutto l'anno agricolo."
+      "original": "Nebbia bassa, bon tempo a lascia.",
+      "translation": "Nebbia bassa, lascia bel tempo.",
+      "note": "Osservazione meteorologica tradizionale, non una previsione certa."
     },
     "foodNote": "La cima alla genovese si può servire fredda, accompagnata da verdure di stagione.",
-    "heroSubline": "In t'a nâve no se buegge o fégato.",
+    "heroSubline": "Nebbia bassa, bon tempo a lascia.",
     "practicalTip": "Anche nelle giornate miti, sui crinali dell’Appennino la temperatura può essere molto più bassa che in città."
   },
   "01-11": {
@@ -247,12 +247,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "In Zùgno o tèn o bòn tempo con un fî",
-      "translation": "A giugno il buon tempo è appeso a un filo (temporali estivi).",
-      "note": "Molto vero anche oggi: giugno può essere bello, ma basta poco a cambiare."
+      "original": "No gh’é mai bonassa sensa burrasca.",
+      "translation": "Non c’è mai bonaccia senza burrasca.",
+      "note": "Il mare invernale ricorda l’alternanza di calma e difficoltà."
     },
     "foodNote": "Una zuppa di ceci con rosmarino e olio ligure riscalda la tavola invernale.",
-    "heroSubline": "A nâve sensa boscioa a l’è persa.",
+    "heroSubline": "No gh’é mai bonassa sensa burrasca.",
     "practicalTip": "Orione è facilmente riconoscibile nelle sere serene grazie alle tre stelle della cintura."
   },
   "01-12": {
@@ -270,12 +270,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "In Lùggio, o sô o l'ammazza o bêu",
-      "translation": "A luglio il sole ammazza il bue",
-      "note": "indica un calore insopportabile"
+      "original": "Zenâ secco, sciùto e san bonn-a annâ a-o Villan.",
+      "translation": "Gennaio secco, asciutto e sano, buona annata al contadino.",
+      "note": "La tradizione contadina associava un gennaio asciutto a un buon raccolto."
     },
     "foodNote": "I finocchi gratinati al forno sono un contorno leggero e profumato.",
-    "heroSubline": "Panciamagra e borsa pinn-a",
+    "heroSubline": "Zenâ secco, sciùto e san bonn-a annâ a-o Villan.",
     "practicalTip": "Una giacca antivento può essere più utile di un indumento molto pesante durante le passeggiate sul mare."
   },
   "01-13": {
@@ -293,12 +293,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "Lùggio l'è o meize da canicola",
-      "translation": "Luglio è il mese del gran caldo",
-      "note": "la canicola"
+      "original": "Portofin scûo, ciêuve segûo.",
+      "translation": "Portofino scuro, pioggia sicura.",
+      "note": "Antico criterio locale per osservare il cielo, non una previsione affidabile."
     },
     "foodNote": "Il cavolfiore bollito si può condire con olio, limone e olive.",
-    "heroSubline": "Êsse comm'un pùrpo",
+    "heroSubline": "Portofin scûo, ciêuve segûo.",
     "practicalTip": "La luce radente del pomeriggio mette in risalto le pietre e gli intonaci del centro storico."
   },
   "01-14": {
@@ -316,12 +316,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "A San Giacomo, l'uga a se pìnze",
-      "translation": "A San Giacomo (25 luglio), l'uva inizia a colorarsi.",
-      "note": ""
+      "original": "Zenò u impe u pussu, settembre u impe i timi.",
+      "translation": "Gennaio riempie i pozzi, settembre riempie i tini.",
+      "note": "Detto ligure sulle riserve d’acqua invernali e la vendemmia."
     },
     "foodNote": "Le bietole sono un ripieno ideale per una torta salata ligure.",
-    "heroSubline": "A famme a cassa o lùpo de tana",
+    "heroSubline": "Zenò u impe u pussu, settembre u impe i timi.",
     "practicalTip": "Controlla l’umidità in casa e arieggia brevemente gli ambienti nelle ore meno fredde."
   },
   "01-15": {
@@ -339,12 +339,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "A Sant’Anna l’ægua a rinfresca a canna",
-      "translation": "La pioggia di Sant'Anna rinfresca la gola",
-      "note": "e le piante"
+      "original": "A nebbia a lascia o tempo ch’a trêuva.",
+      "translation": "La nebbia lascia il tempo che trova.",
+      "note": "Un richiamo alla prudenza nell’interpretare la foschia invernale."
     },
     "foodNote": "Le arance possono profumare una torta casalinga usando anche la scorza non trattata.",
-    "heroSubline": "O zeneize o nasce mugugnando e o meure brontolando",
+    "heroSubline": "A nebbia a lascia o tempo ch’a trêuva.",
     "practicalTip": "La costa può essere mite mentre nelle vallate interne si verificano gelate: attenzione al fondo stradale."
   },
   "01-16": {
@@ -362,12 +362,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "A Sant'Onorâ, o caldo o se n’andâ",
-      "translation": "A Sant’Onorato (16 agosto), il grande caldo se ne va",
-      "note": "Un riferimento al lento cambio di stagione: dopo la metà di agosto il caldo comincia tradizionalmente a perdere forza."
+      "original": "Chi de stæ no se procûa, d’inverno o batte a coa.",
+      "translation": "Chi d’estate non si dà da fare, d’inverno batte la coda.",
+      "note": "La stagione fredda mette alla prova chi non ha preparato le provviste."
     },
     "foodNote": "Una focaccia appena tiepida accompagna bene un pranzo veloce.",
-    "heroSubline": "Nâve ròtta, ògni vento o l’è cóntra.",
+    "heroSubline": "Chi de stæ no se procûa, d’inverno o batte a coa.",
     "practicalTip": "Nei giorni di tramontana, i punti panoramici esposti possono essere sensibilmente più freddi."
   },
   "01-17": {
@@ -385,12 +385,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "San Ròcco o pìgia o caldo e o lo pòrta a-o ròcco",
-      "translation": "San Rocco (16 agosto) prende il caldo e lo mette al riparo",
-      "note": "San Rocco rappresenta simbolicamente il momento in cui il grande caldo viene messo da parte."
+      "original": "O bon mainâ o se conosce a-o cattivo tempo.",
+      "translation": "Il buon marinaio si riconosce col cattivo tempo.",
+      "note": "Le difficoltà rivelano l’esperienza, anche nelle burrasche invernali."
     },
     "foodNote": "Una minestra di farro e verdure è adatta alla stagione.",
-    "heroSubline": "Bon vin o n'ha bezogno de frasca.",
+    "heroSubline": "O bon mainâ o se conosce a-o cattivo tempo.",
     "practicalTip": "La tradizione di sant’Antonio ricorda il legame tra le comunità rurali e gli animali domestici."
   },
   "01-18": {
@@ -408,12 +408,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "Agosto bagnòu, vigne roinæ",
-      "translation": "Agosto troppo bagnato rovina le vigne",
-      "note": "Un avvertimento dei vignaioli: troppa pioggia durante la maturazione può danneggiare l’uva."
+      "original": "Duï soï, neive e freido.",
+      "translation": "Due soli, neve e freddo.",
+      "note": "Detto meteorologico popolare legato ai fenomeni ottici invernali."
     },
     "foodNote": "Le verze stufate con patate sono un contorno economico e nutriente.",
-    "heroSubline": "No se pêu sciusciâ e sciurbî nsemme.",
+    "heroSubline": "Duï soï, neive e freido.",
     "practicalTip": "Nelle sere limpide Sirio brilla a sud, sotto la costellazione di Orione."
   },
   "01-19": {
@@ -431,12 +431,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "In agosto l'erba a se secca in sciô prâ",
-      "translation": "Ad agosto l'erba ingiallisce sui prati",
-      "note": "Descrive il paesaggio di fine estate, quando il sole ha ormai ingiallito prati e pendii."
+      "original": "Nebbia bassa, bon tempo a lascia.",
+      "translation": "Nebbia bassa, lascia bel tempo.",
+      "note": "Osservazione meteorologica tradizionale, non una previsione certa."
     },
     "foodNote": "Il sedano rapa si presta a purè e vellutate dal sapore delicato.",
-    "heroSubline": "Chi vêu l'aggetta, o se l'aspetta.",
+    "heroSubline": "Nebbia bassa, bon tempo a lascia.",
     "practicalTip": "Con pioggia e vento le lastre di pietra del centro storico possono diventare scivolose."
   },
   "01-20": {
@@ -454,12 +454,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "Settenbre o l’ha o sô in poppa e l’ombra in cassa",
-      "translation": "Settembre ha il sole che spinge, ma l'ombra che già raffredda.",
-      "note": "Descrive bene il contrasto del mese: sole ancora caldo e ombra ormai decisamente più fresca."
+      "original": "A Pasquëta ö giorno ö cresce un’ôetta.",
+      "translation": "All’Epifania il giorno cresce un’oretta.",
+      "note": "Il detto celebra il ritorno della luce dopo il solstizio; la misura è popolare, non astronomica."
     },
     "foodNote": "Il baccalà con patate e olive richiama la tradizione ligure dei piatti di pesce conservato.",
-    "heroSubline": "L'abito o ne fa o monacu.",
+    "heroSubline": "A Pasquëta ö giorno ö cresce un’ôetta.",
     "practicalTip": "La durata della luce aumenta gradualmente: osserva come cambia l’orario del tramonto."
   },
   "01-21": {
@@ -477,12 +477,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "Settenbre o l'è o meize ch'o fa cantâ o grillo",
-      "translation": "Settembre è il mese dei grilli.",
-      "note": "Nelle sere ancora miti il canto dei grilli accompagna il lento passaggio verso l'autunno."
+      "original": "No gh’é mai bonassa sensa burrasca.",
+      "translation": "Non c’è mai bonaccia senza burrasca.",
+      "note": "Il mare invernale ricorda l’alternanza di calma e difficoltà."
     },
     "foodNote": "I carciofi possono essere preparati in insalata, se teneri, con limone e olio.",
-    "heroSubline": "A raggia a l’è a muè de l’abilitæ.",
+    "heroSubline": "No gh’é mai bonassa sensa burrasca.",
     "practicalTip": "Le giornate secche e ventose sono favorevoli all’osservazione dei panorami lontani."
   },
   "01-22": {
@@ -500,12 +500,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "Settenbre o l'è o fî d'oro de l'autunno",
-      "translation": "Settembre è il filo d'oro dell'autunno.",
-      "note": "Un'immagine poetica per il mese che unisce la luce dell'estate ai primi colori autunnali."
+      "original": "Portofin scûo, ciêuve segûo.",
+      "translation": "Portofino scuro, pioggia sicura.",
+      "note": "Antico criterio locale per osservare il cielo, non una previsione affidabile."
     },
     "foodNote": "Una frittata di porri è un modo pratico per cucinare le verdure di stagione.",
-    "heroSubline": "A cà senza dònna a l’è ‘na nâve senza timon.",
+    "heroSubline": "Portofin scûo, ciêuve segûo.",
     "practicalTip": "Dopo il tramonto la temperatura può scendere rapidamente nelle zone riparate dal mare."
   },
   "01-23": {
@@ -523,12 +523,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "In Settenbre o dì o s'accurta de un'oa",
-      "translation": "A settembre il giorno si accorcia di un'ora.",
-      "note": "Il proverbio rende immediatamente percepibile la rapida diminuzione della luce durante il mese."
+      "original": "Zenâ secco, sciùto e san bonn-a annâ a-o Villan.",
+      "translation": "Gennaio secco, asciutto e sano, buona annata al contadino.",
+      "note": "La tradizione contadina associava un gennaio asciutto a un buon raccolto."
     },
     "foodNote": "Le patate al forno con rosmarino accompagnano bene un secondo semplice.",
-    "heroSubline": "O mangiâ de moæ o l'è o megio de tutti.",
+    "heroSubline": "Zenâ secco, sciùto e san bonn-a annâ a-o Villan.",
     "practicalTip": "In inverno i sentieri all’ombra possono restare umidi anche dopo diversi giorni senza pioggia."
   },
   "01-24": {
@@ -546,12 +546,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "Tanta nebbia in t'a tæra, tanto sô in t'o mâ.",
-      "translation": "Tanta nebbia sulla terra, tanto sole sul mare.",
-      "note": "Descrive il contrasto frequente tra le foschie costiere e la luce aperta che si può trovare al largo."
+      "original": "Zenò u impe u pussu, settembre u impe i timi.",
+      "translation": "Gennaio riempie i pozzi, settembre riempie i tini.",
+      "note": "Detto ligure sulle riserve d’acqua invernali e la vendemmia."
     },
     "foodNote": "Una fetta di torta di verdure ligure può essere portata anche per un pranzo fuori casa.",
-    "heroSubline": "Chi g'ha ‘na dònna in cà, o g'ha ‘n tesòro.",
+    "heroSubline": "Zenò u impe u pussu, settembre u impe i timi.",
     "practicalTip": "Per fotografare il mare d’inverno, le ore vicine al tramonto offrono spesso luce particolarmente morbida."
   },
   "01-25": {
@@ -569,12 +569,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "O pòrto o l'è a mæ moæ.",
-      "translation": "Il porto è mia madre.",
-      "note": "Il porto rappresenta protezione, ritorno e accoglienza dopo l'incertezza della navigazione."
+      "original": "Chi de stæ no se procûa, d’inverno o batte a coa.",
+      "translation": "Chi d’estate non si dà da fare, d’inverno batte la coda.",
+      "note": "La stagione fredda mette alla prova chi non ha preparato le provviste."
     },
     "foodNote": "Una zuppa di lenticchie e carote è un’alternativa semplice ai piatti delle feste.",
-    "heroSubline": "Chi n’ha n’investe, chi n’ha se ne veste.",
+    "heroSubline": "Chi de stæ no se procûa, d’inverno o batte a coa.",
     "practicalTip": "Prima di salire sui monti controlla l’eventuale presenza di ghiaccio o neve."
   },
   "01-26": {
@@ -592,12 +592,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "O mâ o l'è comme o fêugo: o n'ha amixi.",
-      "translation": "Il mare è come il fuoco: non ha amici.",
-      "note": "Mare e fuoco sono preziosi ma non fanno favoritismi: richiedono sempre prudenza e rispetto."
+      "original": "A nebbia a lascia o tempo ch’a trêuva.",
+      "translation": "La nebbia lascia il tempo che trova.",
+      "note": "Un richiamo alla prudenza nell’interpretare la foschia invernale."
     },
     "foodNote": "I mandarini sono una merenda comoda da portare con sé.",
-    "heroSubline": "Chi g'ha o vento in fàccia, o g'ha o mugugno in bùcca.",
+    "heroSubline": "A nebbia a lascia o tempo ch’a trêuva.",
     "practicalTip": "Nelle giornate di mare mosso osserva le onde da luoghi protetti e lontani dalle scogliere esposte."
   },
   "01-27": {
@@ -615,12 +615,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "A-o mænâ ch’o dòrme, o pèscio o gh’asfùzze.",
-      "translation": "Al marinaio che dorme, il pesce sfugge.",
-      "note": "Le occasioni richiedono presenza e attenzione: chi si distrae rischia di vederle passare."
+      "original": "O bon mainâ o se conosce a-o cattivo tempo.",
+      "translation": "Il buon marinaio si riconosce col cattivo tempo.",
+      "note": "Le difficoltà rivelano l’esperienza, anche nelle burrasche invernali."
     },
     "foodNote": "Un piatto caldo di pasta e fagioli valorizza ingredienti semplici della dispensa.",
-    "heroSubline": "Scioppâ o libeccio, stanni a-o secco.",
+    "heroSubline": "Genova · Giorno della Memoria",
     "practicalTip": "Il Giorno della Memoria è un’occasione per visitare un luogo della memoria o leggere una testimonianza storica."
   },
   "01-28": {
@@ -638,12 +638,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "A pansa a l'è unna brutta bèstia.",
-      "translation": "La pancia è una brutta bestia.",
-      "note": "La fame sa farsi sentire e ricorda quanto siano forti e immediati i bisogni più semplici."
+      "original": "Duï soï, neive e freido.",
+      "translation": "Due soli, neve e freddo.",
+      "note": "Detto meteorologico popolare legato ai fenomeni ottici invernali."
     },
     "foodNote": "Il radicchio si può cuocere alla piastra e condire con olio e poco aceto.",
-    "heroSubline": "Tanti cappelli, tante teste.",
+    "heroSubline": "Duï soï, neive e freido.",
     "practicalTip": "Il cielo invernale è ricco di stelle luminose, tra cui Aldebaran nella costellazione del Toro."
   },
   "01-29": {
@@ -661,12 +661,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "A miseria a l'è unna brutta bestia.",
-      "translation": "La miseria è una brutta bestia.",
-      "note": "Un detto diretto che riconosce quanto la povertà possa rendere difficile e dura la vita quotidiana."
+      "original": "No gh’é mai bonassa sensa burrasca.",
+      "translation": "Non c’è mai bonaccia senza burrasca.",
+      "note": "Il mare invernale ricorda l’alternanza di calma e difficoltà."
     },
     "foodNote": "Le pere cotte con cannella sono un dessert semplice per le serate fredde.",
-    "heroSubline": "O Segnô o batte dove o vêu.",
+    "heroSubline": "No gh’é mai bonassa sensa burrasca.",
     "practicalTip": "I cosiddetti giorni della merla appartengono alla tradizione popolare: non sono necessariamente i più freddi dell’anno."
   },
   "01-30": {
@@ -684,12 +684,12 @@
       "text": ""
     },
     "proverb": {
-      "original": "A-o fìn do fìn, se va tutti in sciù o camin.",
-      "translation": "Alla fine andiamo tutti lungo lo stesso cammino.",
-      "note": "Ricorda l'uguaglianza essenziale delle persone e invita a ridimensionare orgoglio e rivalità."
+      "original": "Nebbia bassa, bon tempo a lascia.",
+      "translation": "Nebbia bassa, lascia bel tempo.",
+      "note": "Osservazione meteorologica tradizionale, non una previsione certa."
     },
     "foodNote": "La panissa di farina di ceci si può servire fritta oppure in insalata.",
-    "heroSubline": "Chi se somiggia o s’ammiggia.",
+    "heroSubline": "Nebbia bassa, bon tempo a lascia.",
     "practicalTip": "A fine gennaio la luce del pomeriggio è già più lunga rispetto all’inizio del mese."
   },
   "01-31": {
@@ -707,22 +707,24 @@
       "text": ""
     },
     "proverb": {
-      "original": "Mangiâ a uffa o l'è o megio boccon.",
-      "translation": "Mangiare a scrocco è il boccone migliore.",
-      "note": "Una battuta sulla soddisfazione di gustare qualcosa quando il conto lo paga qualcun altro."
+      "original": "Chi campa tütu l’annu, u ve’ tüte e feste.",
+      "translation": "Chi vive tutto l’anno vede tutte le feste.",
+      "note": "Un invito a vivere con pazienza il nuovo anno."
     },
     "foodNote": "Una torta di mele chiude il mese con un dolce semplice e stagionale.",
-    "heroSubline": "Nâve in tæra, sàrva o mænâ.",
+    "heroSubline": "Chi campa tütu l’annu, u ve’ tüte e feste.",
     "practicalTip": "Febbraio si avvicina: la durata del giorno continua a crescere, pur restando in pieno inverno."
   }
 });
   Object.assign(data.byDate, {
   "2027-01-10": {
+    "heroSubline": "Genova · Battesimo del Signore",
     "feast": {
       "holiday": "Battesimo del Signore"
     }
   },
   "2027-01-24": {
+    "heroSubline": "Genova · Domenica della Parola di Dio",
     "feast": {
       "holidayAlt": "Domenica della Parola di Dio"
     }

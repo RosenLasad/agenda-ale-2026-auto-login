@@ -1,4 +1,4 @@
-const CACHE_NAME = "agenda-shell-v35";
+const CACHE_NAME = "agenda-shell-v36";
 
 const APP_SHELL = [
   "./",
