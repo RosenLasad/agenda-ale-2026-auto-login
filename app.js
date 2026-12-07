@@ -946,6 +946,10 @@
 
     var todayPrevBtn = $("#todayPrevBtn");
     var todayNextBtn = $("#todayNextBtn");
+    var todayPrevMonthBtn = $("#todayPrevMonthBtn");
+    var todayNextMonthBtn = $("#todayNextMonthBtn");
+    var todayPrevMonthLabel = $("#todayPrevMonthLabel");
+    var todayNextMonthLabel = $("#todayNextMonthLabel");
 
     function getNotesState(){
       if(!state.notes || typeof state.notes !== "object") state.notes = normalizeNotesState(state.notes);
@@ -1884,8 +1888,50 @@ function getTodayViewDate(){
   return base;
 }
 
+function normalizeDateToStart(date){
+  return new Date(date.getFullYear(), date.getMonth(), date.getDate());
+}
+
+function setTodayViewDate(date){
+  var base = normalizeDateToStart(getTodayDate());
+  var target = normalizeDateToStart(date);
+  todayViewOffset = Math.round((target.getTime() - base.getTime()) / 86400000);
+}
+
+function formatTodayMonthJumpLabel(date){
+  var months = ["Gennaio", "Febbraio", "Marzo", "Aprile", "Maggio", "Giugno", "Luglio", "Agosto", "Settembre", "Ottobre", "Novembre", "Dicembre"];
+  return months[date.getMonth()] + " ’" + String(date.getFullYear()).slice(-2);
+}
+
+function updateTodayMonthJumpButtons(){
+  var current = getTodayViewDate();
+  var prevTarget = new Date(current.getFullYear(), current.getMonth() - 1, 1);
+  var nextTarget = new Date(current.getFullYear(), current.getMonth() + 1, 1);
+  var prevLabel = formatTodayMonthJumpLabel(prevTarget);
+  var nextLabel = formatTodayMonthJumpLabel(nextTarget);
+
+  if(todayPrevMonthLabel) todayPrevMonthLabel.textContent = prevLabel;
+  if(todayNextMonthLabel) todayNextMonthLabel.textContent = nextLabel;
+
+  if(todayPrevMonthBtn){
+    todayPrevMonthBtn.setAttribute("title", "Vai al 1° giorno di " + prevLabel);
+    todayPrevMonthBtn.setAttribute("aria-label", "Vai al primo giorno di " + prevLabel);
+  }
+  if(todayNextMonthBtn){
+    todayNextMonthBtn.setAttribute("title", "Vai al 1° giorno di " + nextLabel);
+    todayNextMonthBtn.setAttribute("aria-label", "Vai al primo giorno di " + nextLabel);
+  }
+}
+
+function jumpTodayToMonth(direction){
+  var current = getTodayViewDate();
+  setTodayViewDate(new Date(current.getFullYear(), current.getMonth() + direction, 1));
+  renderTodayPanel();
+}
+
 function renderTodayPanel(){
   if(window.renderTodayView) window.renderTodayView(getTodayViewDate(), { offset: todayViewOffset });
+  updateTodayMonthJumpButtons();
 }
 
 function openNotebookToAddTodo(){
@@ -3561,6 +3607,18 @@ todoActiveList.appendChild(item);
       todayNextBtn.addEventListener("click", function(){
         todayViewOffset += 1;
         renderTodayPanel();
+      });
+    }
+
+    if(todayPrevMonthBtn){
+      todayPrevMonthBtn.addEventListener("click", function(){
+        jumpTodayToMonth(-1);
+      });
+    }
+
+    if(todayNextMonthBtn){
+      todayNextMonthBtn.addEventListener("click", function(){
+        jumpTodayToMonth(1);
       });
     }
 

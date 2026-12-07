@@ -1528,6 +1528,52 @@ header{
   font-size:14px;
 }
 
+.todayMonthJumpRow{
+  display:flex;
+  align-items:stretch;
+  justify-content:space-between;
+  gap:12px;
+  margin-top:14px;
+}
+
+.todayMonthJumpBtn{
+  flex:0 1 calc(50% - 6px);
+  min-width:0;
+  min-height:36px;
+  padding:7px 10px;
+  border-radius:14px;
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  font-size:12px;
+  line-height:1.15;
+}
+
+.todayMonthJumpBtn--prev{
+  justify-content:flex-start;
+  text-align:left;
+}
+
+.todayMonthJumpBtn--next{
+  justify-content:flex-end;
+  text-align:right;
+}
+
+.todayMonthJumpLabel{
+  display:block;
+  min-width:0;
+  font-weight:600;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+.todayMonthJumpArrow{
+  flex:0 0 auto;
+  font-size:14px;
+  line-height:1;
+}
+
 .todayMetaGrid{
   display:grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1656,6 +1702,22 @@ header{
     line-height: 1.05;
   }
 
+  .todayMonthJumpRow{
+    gap:8px;
+    margin-top:12px;
+  }
+
+  .todayMonthJumpBtn{
+    min-height:34px;
+    padding:6px 8px;
+    font-size:11px;
+    gap:5px;
+  }
+
+  .todayMonthJumpLabel{
+    letter-spacing:-.1px;
+  }
+
   .todayMetaGrid{
     grid-template-columns: minmax(0, 2.15fr) minmax(76px, 1fr);
     gap:0;
@@ -1741,6 +1803,15 @@ header{
 }
 
 @media (max-width: 380px){
+  .todayMonthJumpBtn{
+    font-size:10.5px;
+    padding:6px 7px;
+  }
+
+  .todayMonthJumpArrow{
+    font-size:13px;
+  }
+
   .todayMetaItem{
     gap:3px;
     padding:7px 6px;
